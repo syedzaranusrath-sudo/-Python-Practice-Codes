@@ -1,0 +1,11 @@
+var_1=31324216457583754634753645376
+print(var_1)
+var_2=31324216457583754634753645376
+print(var_2+1)
+var_3=123
+var_4=10.1
+print(var_3+var_4)
+print(type(var_3))
+print(var_3)
+print(type(var_4))
+print(var_4)
