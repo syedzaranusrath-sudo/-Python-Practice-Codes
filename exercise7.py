@@ -1,0 +1,5 @@
+weight=input("Enter your weight in kg: ")
+height=input("Enter your height in meters: ")
+bmi_1=int(weight)
+bmi_2=int(height)
+print("your body mass index is: ",bmi_1/bmi_2**2)
