@@ -1,0 +1,13 @@
+a=26
+b=23
+print(a&b)
+c=17
+d=24
+print(c|d)
+print(c^d)
+e=45
+print(~e)
+f=68
+print(f<<2)
+g=56
+print(g>>3)
